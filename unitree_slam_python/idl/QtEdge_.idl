@@ -1,0 +1,41 @@
+module std_msgs {
+  module msg {
+    module dds_ {
+      struct String_ {
+        string data_;
+      };
+    };
+  };
+};
+
+module graph_msg {
+  module msg {
+    module dds_ {
+      struct Edge_ {
+        sequence<unsigned short> edge_name_;
+        sequence<unsigned short> start_node_name_;
+        sequence<unsigned short> end_node_name_;
+        sequence<float> edge_length_;
+        sequence<unsigned short> dog_stats_;
+        sequence<unsigned short> dog_back_stats_;
+        sequence<float> dog_speed_;
+        sequence<unsigned short> edge_state_;
+        sequence<float> edge_state_1_;
+        sequence<unsigned short> edge_state_2_;
+        sequence<unsigned short> edge_state_3_;
+        sequence<unsigned short> edge_state_4_;
+      };
+    };
+  };
+};
+
+module unitree_interfaces {
+  module msg {
+    module dds_ {
+      struct QtEdge_ {
+        std_msgs::msg::dds_::String_ seq_;
+        graph_msg::msg::dds_::Edge_ edge_;
+      };
+    };
+  };
+};

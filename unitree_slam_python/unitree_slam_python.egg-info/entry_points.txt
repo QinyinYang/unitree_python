@@ -1,0 +1,3 @@
+[console_scripts]
+slam-demo = unitree_slam_example.demo_b2:main
+
